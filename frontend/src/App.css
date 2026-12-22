@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+header,
+nav {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+header {
+  justify-content: space-between;
+}
+
+.page-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.box {
+  max-width: 340px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+}
+
+input,
+.box button,
+.admin-table {
+  width: 100%;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+.row label {
+  display: inline;
+}
+
+footer {
+  text-align: center;
+}
+
+.cardorder {
+  display: grid;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
